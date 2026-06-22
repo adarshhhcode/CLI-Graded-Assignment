@@ -1,0 +1,19 @@
+1. lsof
+
+The lsof command displayed open files and the processes using them. This helps investigate file access issues.
+
+2. File Descriptors
+
+The /proc/self/fd directory showed file descriptors used by the current process. Standard input, output, and error were identified.
+
+3. Output Redirection
+
+The > operator redirected command output into a file successfully.
+
+4. Error Redirection
+
+The 2> operator redirected error messages into a separate file without displaying them on the terminal.
+
+5. Resource Limits
+
+The ulimit command displayed operating system resource limits that affect process execution and file handling.

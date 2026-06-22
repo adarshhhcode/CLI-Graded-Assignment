@@ -1,0 +1,14 @@
+1. mkdir:
+   The mkdir command was used to create the project workspace and subdirectories. This established an organized directory structure for storing project files.
+
+2. ls -ld:
+   The command displayed directory permissions and ownership information. It helped verify access rights before and after modification.
+
+3. chmod 700:
+   The chmod command restricted access to the workspace so that only the owner can access it. This improves the security of project data.
+
+4. umask:
+   The umask command displayed the default permission mask used when creating new files and directories. It influences initial permission settings.
+
+5. Ownership:
+   Ownership information confirmed that the workspace belongs to the current user account and group.

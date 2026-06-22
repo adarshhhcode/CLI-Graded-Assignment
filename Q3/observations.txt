@@ -1,0 +1,19 @@
+1. File Creation
+
+A file named original.txt was created and used as the source file for the experiment.
+
+2. Hard Link
+
+The hard link shared the same inode number as the original file. This demonstrated that both names refer to the same underlying file data.
+
+3. Symbolic Link
+
+The symbolic link had a different inode number and referenced the original file path rather than the file data itself.
+
+4. Metadata Collection
+
+The stat command provided detailed metadata including inode number, ownership, permissions, file size, and timestamps.
+
+5. File Deletion Test
+
+After deleting the original file, the hard link continued to work while the symbolic link failed. This clearly demonstrated the behavioral difference between the two link types.

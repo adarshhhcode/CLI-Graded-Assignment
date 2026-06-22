@@ -1,0 +1,19 @@
+1. lsblk
+
+The lsblk command displayed available storage devices and partition information.
+
+2. df -h
+
+The df -h command displayed mounted file systems and their storage utilization in a human-readable format.
+
+3. du -sh
+
+The command summarized disk space usage for the home directory.
+
+4. df -i
+
+The df -i command displayed inode usage statistics for mounted file systems.
+
+5. Storage Assessment
+
+Storage resources were successfully analyzed using Linux storage management utilities. Disk usage and inode utilization appeared accessible and measurable.

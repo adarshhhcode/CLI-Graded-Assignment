@@ -1,0 +1,24 @@
+1. Command: id
+
+Observation:
+The id command displayed my username, user ID (UID), group ID (GID), and the groups associated with my account. This information helps verify user identity and permissions in the Linux system.
+
+2. Command: echo $SHELL
+
+Observation:
+The command displayed the current shell being used by my account. The output showed that the Bash shell is configured as the default shell.
+
+3. Command: pwd
+
+Observation:
+The pwd command displayed the present working directory. It confirmed that I was working inside the Q1 folder of the assignment.
+
+4. Command: ls -la
+
+Observation:
+The command listed all files and directories, including hidden entries. Since the folder was newly created, only the current and parent directory entries were shown.
+
+5. Command: ping -c 4 google.com
+
+Observation:
+The ping command successfully sent and received packets from google.com. The result confirmed that the system has active internet connectivity.

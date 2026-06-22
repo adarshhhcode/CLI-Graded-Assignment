@@ -1,0 +1,17 @@
+Linux Environment Verification Report
+
+1. Username and Groups:
+uid=1000(adarshhhcode) gid=1000(adarshhhcode) groups=1000(adarshhhcode),4(adm),20(dialout),24(cdrom),25(floppy),27(sudo),29(audio),30(dip),44(video),46(plugdev),100(users),107(netdev)
+
+2. Current Shell:
+/bin/bash
+
+3. Current Working Directory:
+/home/adarshhhcode/CLI-Graded-Assignment/Q1
+
+4. Files and Directories:
+.
+..
+
+5. Network Connectivity Verification:
+4 packets transmitted, 4 received, 0% packet loss

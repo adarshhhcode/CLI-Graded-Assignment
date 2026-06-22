@@ -1,0 +1,34 @@
+File System and Link Analysis Report
+
+1. Inode Numbers
+
+The inode numbers were obtained using the ls -li command. The original file and hard link shared the same inode number, while the symbolic link had a different inode number.
+
+2. Comparison Between Hard Link and Symbolic Link
+
+Hard Link:
+
+* Shares the same inode as the original file.
+* Points directly to file data.
+* Continues to work even if the original filename is deleted.
+
+Symbolic Link:
+
+* Has its own inode.
+* Stores a reference to the original file path.
+* Becomes invalid if the original file is deleted.
+
+3. Effect of Deleting the Original File
+
+After deleting original.txt:
+
+* hardlink.txt continued to function normally.
+* symlink.txt became a broken link and could not access the file contents.
+
+4. Metadata Collected
+
+Metadata was collected using the stat command. Information such as inode number, file size, permissions, ownership, and timestamps was observed.
+
+5. Conclusion
+
+Hard links provide direct access to file data through the same inode and remain functional after the original filename is deleted. Symbolic links depend on the file path and become unusable if the target file is removed.
